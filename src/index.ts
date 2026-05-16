@@ -6,14 +6,22 @@ import express from 'express';
 import { buildSchema } from 'type-graphql';
 import { buildContext } from './graphql/context';
 import { AuthResolver } from './resolvers/auth.resolver';
+import { CommentResolver } from './resolvers/comment.resolver';
 import { IdeaResolver } from './resolvers/idea.resolver';
 import { UserResolver } from './resolvers/user.resolver';
+import { VoteResolver } from './resolvers/vote.resolver';
 
 async function bootstrap() {
   const app = express();
 
   const schema = await buildSchema({
-    resolvers: [AuthResolver, UserResolver, IdeaResolver],
+    resolvers: [
+      AuthResolver,
+      UserResolver,
+      IdeaResolver,
+      VoteResolver,
+      CommentResolver,
+    ],
     validate: false,
     emitSchemaFile: './schema.graphql',
   });

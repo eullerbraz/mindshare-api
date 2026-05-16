@@ -1,5 +1,7 @@
 import { Field, GraphQLISODateTime, ID, ObjectType } from 'type-graphql';
+import { CommentModel } from './comment.model';
 import { UserModel } from './user.model';
+import { VoteModel } from './vote.model';
 
 @ObjectType()
 export class IdeaModel {
@@ -20,6 +22,12 @@ export class IdeaModel {
 
   @Field(() => UserModel, { nullable: true })
   author?: UserModel;
+
+  @Field(() => [CommentModel], { nullable: true })
+  comments?: CommentModel[];
+
+  @Field(() => [VoteModel], { nullable: true })
+  votes?: VoteModel[];
 
   @Field(() => GraphQLISODateTime)
   createdAt!: Date;
