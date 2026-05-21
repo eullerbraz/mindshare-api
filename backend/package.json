@@ -31,6 +31,7 @@
     "@as-integrations/express5": "^1.1.2",
     "@prisma/client": "^6.16.2",
     "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
     "express": "^5.2.1",
     "graphql": "^16.14.0",
     "jsonwebtoken": "^9.0.3",
@@ -38,11 +39,12 @@
     "type-graphql": "^2.0.0-rc.3"
   },
   "devDependencies": {
+    "@prisma/client": "^6.16.2",
+    "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^25.8.0",
     "dotenv": "^17.4.2",
-    "@prisma/client": "^6.16.2",
     "tsx": "^4.22.0",
     "typescript": "^6.0.3"
   }
